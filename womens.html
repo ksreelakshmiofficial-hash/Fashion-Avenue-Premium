@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Women's Collection | Fashion Avenue</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap');
+:root{--wine:#4a1426;--deep:#2a0913;--gold:#d4a08a;--gold-light:#f6d5c8;--gold-ink:#8f4f3c;--ivory:#fbf3f0;--card:#fffaf8;--ink:#2b171c;--muted:#755f64;--line:#edd8d1;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;background:radial-gradient(circle at 12% 18%,rgba(212,160,138,.18),transparent 38%),radial-gradient(circle at 88% 70%,rgba(74,20,38,.08),transparent 40%),var(--ivory)}
+img{display:block;max-width:100%}a{text-decoration:none;color:inherit}
+.topline{background:var(--deep);color:var(--gold-light);text-align:center;font-size:11px;letter-spacing:3px;text-transform:uppercase;padding:9px 16px}
+.site-header{background:linear-gradient(135deg,var(--deep),var(--wine));border-bottom:1px solid var(--gold)}
+.bar{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:14px 24px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold-light)}
+.brand img{width:58px;height:58px;object-fit:contain;mix-blend-mode:screen;filter:hue-rotate(-22deg) saturate(.75) brightness(1.15)}
+.brand strong{display:block;font:600 27px/1.1 var(--serif);letter-spacing:4px}
+.brand small{display:block;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+nav a{color:#fbece7;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent;transition:.3s}
+nav a:hover,nav a.active{color:var(--gold-light);border-color:var(--gold)}
+.hero{min-height:620px;display:flex;align-items:center;padding:70px max(24px,calc((100% - 1190px)/2));color:#fff;background-size:cover;background-position:center 25%}
+.hero.small{min-height:400px}
+.hero-box{max-width:560px}
+.hero h1{font:600 clamp(42px,6.4vw,78px)/1.02 var(--serif)}
+.hero.small h1{font-size:clamp(38px,5vw,62px)}
+.hero h1 em{color:var(--gold-light);font-weight:500}
+.hero p{margin:18px 0 28px;color:#f8ebe7;font-weight:300;font-size:17px;max-width:460px}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-ink);font-weight:500;margin-bottom:10px}
+.hero .eyebrow,.dark .eyebrow{color:var(--gold)}
+.button,button{display:inline-block;background:linear-gradient(120deg,#c4897a,#f6d5c8,#c4897a);background-size:200%;color:var(--deep);border:0;padding:14px 30px;font:600 12px var(--sans);letter-spacing:2.5px;text-transform:uppercase;cursor:pointer;transition:.4s}
+.button:hover,button:hover{background-position:100%;transform:translateY(-2px)}
+.button.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold-light);margin-left:10px}
+.strip{background:var(--wine);color:var(--gold-light);display:flex;justify-content:center;flex-wrap:wrap;gap:10px 56px;padding:18px;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.section{max-width:1240px;margin:auto;padding:76px 24px 10px}
+.section:last-of-type{padding-bottom:80px}
+.title{text-align:center;margin-bottom:38px}
+.title h2{font:600 clamp(32px,4vw,46px)/1.15 var(--serif)}
+.title h2::after{content:'';display:block;width:70px;height:1px;background:var(--gold);margin:16px auto 0}
+.title p:not(.eyebrow){color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:9px;transition:.4s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 22px 44px rgba(74,20,38,.18)}
+.pic{overflow:hidden;aspect-ratio:3/4;background:#f1e1dc;position:relative}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .pic img{transform:scale(1.07)}
+.tag{position:absolute;top:10px;left:10px;background:var(--wine);color:var(--gold-light);font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:5px 11px}
+.info{text-align:center;padding:16px 8px 10px;flex:1}
+.info h3{font:600 22px/1.2 var(--serif);margin-bottom:6px}
+.info p{color:var(--muted);font-size:13px;margin-bottom:10px}
+.info .price{color:var(--gold-ink);font-size:17px;font-weight:600}
+.link{font-size:11px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:3px;color:var(--wine);font-weight:500}
+.chips{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:30px 20px 0}
+.chips a{border:1px solid var(--gold);padding:9px 24px;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:var(--card)}
+.chips a:hover{background:var(--wine);color:var(--gold-light)}
+.dark{background:linear-gradient(135deg,var(--deep),#5c1a30);color:#fff;text-align:center;padding:70px 22px;margin-top:70px}
+.dark h2{font:600 clamp(32px,4vw,46px)/1.2 var(--serif);color:var(--gold-light)}
+.dark p:not(.eyebrow){margin:10px 0 24px;color:#ead5d3}
+table{width:min(800px,100%);margin:auto;border-collapse:collapse;background:var(--card);text-align:left}
+th{background:var(--wine);color:var(--gold-light);font-weight:500;letter-spacing:1px}
+th,td{padding:15px 18px;border:1px solid var(--line)}
+.sale{color:var(--gold-ink);font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border:1px solid var(--gold);padding:9px}
+.split h2{font:600 38px/1.2 var(--serif);margin-bottom:14px}
+.split p{margin-bottom:12px;color:var(--muted)}
+.box{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px}
+.box h2,.box h3{font:600 27px var(--serif);margin-bottom:10px}
+.box p{color:var(--muted);font-size:14px;margin-bottom:12px}
+label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:12px 0 6px;color:var(--muted)}
+input,select,textarea{width:100%;padding:13px;border:1px solid var(--line);background:#fff;font:14px var(--sans)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
+.box button{margin-top:18px}
+footer{background:var(--deep);color:#d9c0c2;text-align:center;padding:44px 20px 24px;border-top:1px solid var(--gold)}
+footer h2{font:600 28px var(--serif);letter-spacing:5px;color:var(--gold-light)}
+footer nav{justify-content:center;margin:20px 0}
+footer p{font-size:13px}
+@media(max-width:980px){.grid,.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
+@media(max-width:600px){.bar{justify-content:center}nav{justify-content:center;gap:2px 16px}.hero{min-height:520px;background-position:65% center}.grid{gap:12px}.grid.three{grid-template-columns:1fr}.section{padding-left:14px;padding-right:14px}.info h3{font-size:18px}.card{padding:5px}.button.ghost{margin:12px 0 0}th,td{padding:10px 8px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="topline">Premium style · Friendly prices</div>
+<header class="site-header"><div class="bar">
+<a class="brand" href="index.html"><img src="logo-mark.png" alt=""><span><strong>FASHION AVENUE</strong><small>Fashion · Quality · Style</small></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="mens.html">Men</a><a href="womens.html" class="active">Women</a><a href="Offer.html">Offers</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero small" style="background-image:linear-gradient(90deg,rgba(42,9,19,.92),rgba(42,9,19,.62) 45%,rgba(42,9,19,.08)),url('wc1.jpg');background-position:center 12%">
+<div class="hero-box"><p class="eyebrow">The womenswear edit</p><h1>Women's <em>Collection</em></h1><p>Expressive pieces for everyday elegance and special occasions.</p></div></section><div class="chips"><a href="#dresses">Dresses</a><a href="#tops">Tops</a><a href="#sarees">Sarees</a></div><section class="section" id="dresses"><div class="title"><p class="eyebrow">Graceful days</p><h2>Dresses</h2></div><div class="grid ">
+<article class="card"><div class="pic"><img src="floral.jpg" alt="Floral Day Dress" loading="lazy"><span class="tag">Bestseller</span></div><div class="info"><h3>Floral Day Dress</h3><p class="price">₹1299</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="summer.jpg" alt="White Summer Dress" loading="lazy"></div><div class="info"><h3>White Summer Dress</h3><p class="price">₹1399</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1678801868819-4e17d4ea7cde?auto=format&fit=crop&w=1200&q=90" alt="Scarlet Evening Dress" loading="lazy"><span class="tag">New</span></div><div class="info"><h3>Scarlet Evening Dress</h3><p class="price">₹1899</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1683660107856-cdad7a562d12?auto=format&fit=crop&w=1200&q=90" alt="Sunset Orange Dress" loading="lazy"></div><div class="info"><h3>Sunset Orange Dress</h3><p class="price">₹1699</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1617383619176-593fe8bfcde4?auto=format&fit=crop&w=1200&q=90" alt="Blue Polka Dress" loading="lazy"></div><div class="info"><h3>Blue Polka Dress</h3><p class="price">₹1499</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1200&q=90" alt="Red Polka Dress" loading="lazy"></div><div class="info"><h3>Red Polka Dress</h3><p class="price">₹1499</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1762154057377-cc9d3dd6900c?auto=format&fit=crop&w=1200&q=90" alt="Floral Sundress" loading="lazy"><span class="tag">New</span></div><div class="info"><h3>Floral Sundress</h3><p class="price">₹1399</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1532675432006-329c6fed7045?auto=format&fit=crop&w=1200&q=90" alt="White Button Dress" loading="lazy"></div><div class="info"><h3>White Button Dress</h3><p class="price">₹1599</p><a class="link" href="contact.html">Enquire now</a></div></article>
+</div></section><section class="section" id="tops"><div class="title"><p class="eyebrow">Effortless chic</p><h2>Tops</h2></div><div class="grid ">
+<article class="card"><div class="pic"><img src="stylishtop.jpg" alt="Rust Cowl Top" loading="lazy"><span class="tag">Bestseller</span></div><div class="info"><h3>Rust Cowl Top</h3><p class="price">₹899</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="casualtop.jpg" alt="Striped Off-Shoulder Top" loading="lazy"></div><div class="info"><h3>Striped Off-Shoulder Top</h3><p class="price">₹799</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="oversizedT.jpg" alt="Graphic Oversized Tee" loading="lazy"></div><div class="info"><h3>Graphic Oversized Tee</h3><p class="price">₹899</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="wc1.jpg" alt="Ivory Satin Top" loading="lazy"><span class="tag">New</span></div><div class="info"><h3>Ivory Satin Top</h3><p class="price">₹1199</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=90" alt="Black Crew Top" loading="lazy"></div><div class="info"><h3>Black Crew Top</h3><p class="price">₹699</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=90" alt="Pinstripe Collar Top" loading="lazy"></div><div class="info"><h3>Pinstripe Collar Top</h3><p class="price">₹999</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1614204424926-196a80bf0be8?auto=format&fit=crop&w=1200&q=90" alt="Black Scoop Neck Top" loading="lazy"></div><div class="info"><h3>Black Scoop Neck Top</h3><p class="price">₹799</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=90" alt="Everyday Essential Top" loading="lazy"></div><div class="info"><h3>Everyday Essential Top</h3><p class="price">₹699</p><a class="link" href="contact.html">Enquire now</a></div></article>
+</div></section><section class="section" id="sarees"><div class="title"><p class="eyebrow">Festive elegance</p><h2>Sarees</h2></div><div class="grid ">
+<article class="card"><div class="pic"><img src="tradi.jpg" alt="Emerald Green Saree" loading="lazy"><span class="tag">Bestseller</span></div><div class="info"><h3>Emerald Green Saree</h3><p class="price">₹2799</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="stylishsaree.jpg" alt="Pastel Sequin Saree" loading="lazy"><span class="tag">New</span></div><div class="info"><h3>Pastel Sequin Saree</h3><p class="price">₹3499</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e?auto=format&fit=crop&w=1200&q=90" alt="Blue Silk Saree" loading="lazy"></div><div class="info"><h3>Blue Silk Saree</h3><p class="price">₹2499</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1610189338175-0782dfdb0c04?auto=format&fit=crop&w=1200&q=90" alt="Peach Occasion Saree" loading="lazy"></div><div class="info"><h3>Peach Occasion Saree</h3><p class="price">₹3299</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=90" alt="Classic Festive Saree" loading="lazy"></div><div class="info"><h3>Classic Festive Saree</h3><p class="price">₹2899</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1200&q=90" alt="Pink Orange Saree" loading="lazy"></div><div class="info"><h3>Pink Orange Saree</h3><p class="price">₹2699</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1610047520958-b42ebcd2f6cb?auto=format&fit=crop&w=1200&q=90" alt="Red &amp; White Saree" loading="lazy"></div><div class="info"><h3>Red &amp; White Saree</h3><p class="price">₹2599</p><a class="link" href="contact.html">Enquire now</a></div></article>
+<article class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1610030469839-f909584b43f1?auto=format&fit=crop&w=1200&q=90" alt="Maroon Heritage Saree" loading="lazy"><span class="tag">New</span></div><div class="info"><h3>Maroon Heritage Saree</h3><p class="price">₹2999</p><a class="link" href="contact.html">Enquire now</a></div></article>
+</div></section>
+</main>
+<footer><h2>FASHION AVENUE</h2><p>Luxury you can wear every day.</p><nav><a href="index.html">Home</a><a href="mens.html">Men</a><a href="womens.html" class="active">Women</a><a href="Offer.html">Offers</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><p>© 2026 Fashion Avenue</p></footer>
+</body>
+</html>

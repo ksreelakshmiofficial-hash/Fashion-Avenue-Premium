@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Fashion Avenue</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap');
+:root{--wine:#4a1426;--deep:#2a0913;--gold:#d4a08a;--gold-light:#f6d5c8;--gold-ink:#8f4f3c;--ivory:#fbf3f0;--card:#fffaf8;--ink:#2b171c;--muted:#755f64;--line:#edd8d1;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.65;background:radial-gradient(circle at 12% 18%,rgba(212,160,138,.18),transparent 38%),radial-gradient(circle at 88% 70%,rgba(74,20,38,.08),transparent 40%),var(--ivory)}
+img{display:block;max-width:100%}a{text-decoration:none;color:inherit}
+.topline{background:var(--deep);color:var(--gold-light);text-align:center;font-size:11px;letter-spacing:3px;text-transform:uppercase;padding:9px 16px}
+.site-header{background:linear-gradient(135deg,var(--deep),var(--wine));border-bottom:1px solid var(--gold)}
+.bar{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:14px 24px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold-light)}
+.brand img{width:58px;height:58px;object-fit:contain;mix-blend-mode:screen;filter:hue-rotate(-22deg) saturate(.75) brightness(1.15)}
+.brand strong{display:block;font:600 27px/1.1 var(--serif);letter-spacing:4px}
+.brand small{display:block;font-size:9px;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+nav a{color:#fbece7;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent;transition:.3s}
+nav a:hover,nav a.active{color:var(--gold-light);border-color:var(--gold)}
+.hero{min-height:620px;display:flex;align-items:center;padding:70px max(24px,calc((100% - 1190px)/2));color:#fff;background-size:cover;background-position:center 25%}
+.hero.small{min-height:400px}
+.hero-box{max-width:560px}
+.hero h1{font:600 clamp(42px,6.4vw,78px)/1.02 var(--serif)}
+.hero.small h1{font-size:clamp(38px,5vw,62px)}
+.hero h1 em{color:var(--gold-light);font-weight:500}
+.hero p{margin:18px 0 28px;color:#f8ebe7;font-weight:300;font-size:17px;max-width:460px}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold-ink);font-weight:500;margin-bottom:10px}
+.hero .eyebrow,.dark .eyebrow{color:var(--gold)}
+.button,button{display:inline-block;background:linear-gradient(120deg,#c4897a,#f6d5c8,#c4897a);background-size:200%;color:var(--deep);border:0;padding:14px 30px;font:600 12px var(--sans);letter-spacing:2.5px;text-transform:uppercase;cursor:pointer;transition:.4s}
+.button:hover,button:hover{background-position:100%;transform:translateY(-2px)}
+.button.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold-light);margin-left:10px}
+.strip{background:var(--wine);color:var(--gold-light);display:flex;justify-content:center;flex-wrap:wrap;gap:10px 56px;padding:18px;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.section{max-width:1240px;margin:auto;padding:76px 24px 10px}
+.section:last-of-type{padding-bottom:80px}
+.title{text-align:center;margin-bottom:38px}
+.title h2{font:600 clamp(32px,4vw,46px)/1.15 var(--serif)}
+.title h2::after{content:'';display:block;width:70px;height:1px;background:var(--gold);margin:16px auto 0}
+.title p:not(.eyebrow){color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:9px;transition:.4s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 22px 44px rgba(74,20,38,.18)}
+.pic{overflow:hidden;aspect-ratio:3/4;background:#f1e1dc;position:relative}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.card:hover .pic img{transform:scale(1.07)}
+.tag{position:absolute;top:10px;left:10px;background:var(--wine);color:var(--gold-light);font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:5px 11px}
+.info{text-align:center;padding:16px 8px 10px;flex:1}
+.info h3{font:600 22px/1.2 var(--serif);margin-bottom:6px}
+.info p{color:var(--muted);font-size:13px;margin-bottom:10px}
+.info .price{color:var(--gold-ink);font-size:17px;font-weight:600}
+.link{font-size:11px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:3px;color:var(--wine);font-weight:500}
+.chips{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:30px 20px 0}
+.chips a{border:1px solid var(--gold);padding:9px 24px;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:var(--card)}
+.chips a:hover{background:var(--wine);color:var(--gold-light)}
+.dark{background:linear-gradient(135deg,var(--deep),#5c1a30);color:#fff;text-align:center;padding:70px 22px;margin-top:70px}
+.dark h2{font:600 clamp(32px,4vw,46px)/1.2 var(--serif);color:var(--gold-light)}
+.dark p:not(.eyebrow){margin:10px 0 24px;color:#ead5d3}
+table{width:min(800px,100%);margin:auto;border-collapse:collapse;background:var(--card);text-align:left}
+th{background:var(--wine);color:var(--gold-light);font-weight:500;letter-spacing:1px}
+th,td{padding:15px 18px;border:1px solid var(--line)}
+.sale{color:var(--gold-ink);font-weight:600}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border:1px solid var(--gold);padding:9px}
+.split h2{font:600 38px/1.2 var(--serif);margin-bottom:14px}
+.split p{margin-bottom:12px;color:var(--muted)}
+.box{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px}
+.box h2,.box h3{font:600 27px var(--serif);margin-bottom:10px}
+.box p{color:var(--muted);font-size:14px;margin-bottom:12px}
+label{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:12px 0 6px;color:var(--muted)}
+input,select,textarea{width:100%;padding:13px;border:1px solid var(--line);background:#fff;font:14px var(--sans)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
+.box button{margin-top:18px}
+footer{background:var(--deep);color:#d9c0c2;text-align:center;padding:44px 20px 24px;border-top:1px solid var(--gold)}
+footer h2{font:600 28px var(--serif);letter-spacing:5px;color:var(--gold-light)}
+footer nav{justify-content:center;margin:20px 0}
+footer p{font-size:13px}
+@media(max-width:980px){.grid,.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
+@media(max-width:600px){.bar{justify-content:center}nav{justify-content:center;gap:2px 16px}.hero{min-height:520px;background-position:65% center}.grid{gap:12px}.grid.three{grid-template-columns:1fr}.section{padding-left:14px;padding-right:14px}.info h3{font-size:18px}.card{padding:5px}.button.ghost{margin:12px 0 0}th,td{padding:10px 8px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="topline">Premium style · Friendly prices</div>
+<header class="site-header"><div class="bar">
+<a class="brand" href="index.html"><img src="logo-mark.png" alt=""><span><strong>FASHION AVENUE</strong><small>Fashion · Quality · Style</small></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="mens.html">Men</a><a href="womens.html">Women</a><a href="Offer.html">Offers</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero small" style="background-image:linear-gradient(90deg,rgba(42,9,19,.92),rgba(42,9,19,.62) 45%,rgba(42,9,19,.08)),url('wc1.jpg');background-position:center 12%">
+<div class="hero-box"><p class="eyebrow">We're here to help</p><h1>Get in <em>Touch</em></h1><p>Have a question about an order or a collection? Send us a message.</p></div></section><section class="section"><div class="grid ">
+<div class="box"><h3>Visit us</h3><p>MG Road, Kochi, Kerala</p></div>
+<div class="box"><h3>Call us</h3><p>+91 98563 45227</p></div>
+<div class="box"><h3>Write to us</h3><p>support@fashionavenue.com</p></div>
+<div class="box"><h3>Opening hours</h3><p>Monday - Saturday: 9 AM - 8 PM</p></div>
+</div></section><section class="section"><form class="box" action="#" method="post" style="max-width:720px;margin:auto"><h2>Send us a message</h2>
+<label for="fullname">Full name</label><input id="fullname" name="fullname" required>
+<label for="email">Email</label><input id="email" name="email" type="email" required>
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="+91">
+<label for="subject">Subject</label><select id="subject" name="subject"><option>Order related</option><option>Cloth variety</option></select>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+<button type="submit">Send message</button>
+<p style="margin:12px 0 0;font-size:12px">Note: this form needs a form-handling service to deliver messages.</p></form></section>
+</main>
+<footer><h2>FASHION AVENUE</h2><p>Luxury you can wear every day.</p><nav><a href="index.html">Home</a><a href="mens.html">Men</a><a href="womens.html">Women</a><a href="Offer.html">Offers</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a></nav><p>© 2026 Fashion Avenue</p></footer>
+</body>
+</html>
